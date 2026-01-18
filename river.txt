@@ -1,9 +1,4 @@
 The river flowed gently.
-<<<<<<< HEAD
-It reflected the sunlight.
-Nearby, an owl hooted The valley seemed alive.
-=======
-It reflected the moonlight.
+It reflected the sunshine.
 Nearby, an owl hooted.
-The forest seemed alive.
->>>>>>> branch2
+The mountain seemed alive.
